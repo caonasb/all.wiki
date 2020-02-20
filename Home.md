@@ -4,22 +4,28 @@
 
 
 ### 色玖地址发布页
-### 【地址1】：https://cms2.xyz
-### 【地址2】：https://cms1.xyz
+### 【地址1】：https://cms1.xyz
 ### 【海外用户地址】：https://xfcms.club
+
+### 色玖二代地址发布页
+### 【地址1】：https://cms20.xyz
 
 
 ### 富三代地址发布页
-### 【地址1】：https://cms6.xyz
+### 【地址1】：https://cms17.xyz
+
+### 富五代地址发布页
+### 【地址1】：https://cms5.xyz
 
 
-### 98K地址发布页
-### 【地址1】：https://cms7.xyz
+### 女神娱乐地址发布页
+### 【地址1】：https://cms16.xyz
 
+### 片多多地址发布页
+### 【地址1】：https://cms8.xyz
 
 ### 91会所地址发布页
 ### 【地址1】：https://cms3.xyz
-### 【地址2】：https://cms5.xyz
 
 
 ### 【广告联系方式】：maybe_user01@protonmail.com
