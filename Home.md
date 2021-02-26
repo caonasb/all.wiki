@@ -2,19 +2,11 @@
 
 ### [点击下载谷歌浏览器](https://www.google.cn/chrome/)
 
-
-### 色玖地址发布页
-### 【地址1】：https://cms1.xyz
-### 【地址2】：https://cms38.xyz
-
 ### 色玖二代地址发布页
 ### 【地址1】：https://cms15.xyz
 
-### 富三代地址发布页
-### 【地址1】：https://cms17.xyz
-
-### 富五代地址发布页
-### 【地址1】：https://cms55.xyz
+### 富六代地址发布页
+### 【地址1】：https://cms28.xyz
 
 ### 片多多地址发布页
 ### 【地址1】：https://cms39.xyz
@@ -33,6 +25,14 @@
 
 ### 91会所地址发布页
 ### 【地址1】：https://cms50.xyz
+
+### 色玖地址发布页
+### 【地址1】：https://cms61.xyz
+### 【地址2】：https://cms38.xyz
+
+### 富三代地址发布页
+### 【地址1】：https://cms17.xyz
+### 【地址2】：https://cms55.xyz
 
 ### 【广告联系方式】：maybe_user01@protonmail.com
 
