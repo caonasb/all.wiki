@@ -32,6 +32,6 @@
 ### 必射网地址发布页
 ### 【地址1】：https://cms57.xyz
 
-### 【防迷路联系邮箱】：maybe_user01@protonmail.com
+### 【防迷路联系邮箱】：zuixindizhi@proton.me
 
 ### 重要提示：一定记得收藏本页面，随时找到回家的路！
