@@ -16,9 +16,6 @@
 ### 黄瓜社区地址发布页
 ### 【地址1】：https://cangjingge.buzz
 
-### chatGPT视频大全地址发布页
-### 【地址1】：https://chatgptvideo.xyz
-
 ### 【防迷路联系邮箱】：zuixindizhi@proton.me
 
 ### 重要提示：一定记得收藏本页面，随时找到回家的路！
