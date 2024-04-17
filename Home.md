@@ -11,10 +11,10 @@
 ### 【地址1】：https://91guochanjp6.buzz
 
 ### 粉嫩小姐姐地址发布页
-### 【地址1】：https://fennenxiaojj3.buzz
+### 【地址1】：https://fennenxiaojj32.buzz/粉嫩小姐姐
 
 ### 黄瓜社区地址发布页
-### 【地址1】：https://cangjingge.buzz
+### 【地址1】：https://cangjingge11.buzz/黄瓜社区
 
 ### 【防迷路联系邮箱】：zuixindizhi@proton.me
 
