@@ -16,6 +16,18 @@
 ### 黄瓜社区地址发布页
 ### 【地址1】：https://cangjingge11.buzz/黄瓜社区
 
+### 蜜汁TV地址发布页
+### 【地址1】：https://mizhitv1.buzz
+
+### 少女集中营地址发布页
+### 【地址1】：https://shaonvjizy12.buzz/jzy
+
+### 超级淫先生地址发布页
+### 【地址1】：https://chaojiyinxs50.buzz
+
+### 精品阁地址发布页
+### 【地址1】：https://jingpinge.buzz
+
 ### 【防迷路联系邮箱】：zuixindizhi@proton.me
 
 ### 重要提示：一定记得收藏本页面，随时找到回家的路！
