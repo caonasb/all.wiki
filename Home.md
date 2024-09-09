@@ -5,10 +5,10 @@
 ### [点击下载yandex浏览器](https://browser.yandex.com/)
 
 ### 爆料网地址发布页
-### 【地址1】：https://baoliaowang88.buzz
+### 【地址1】：https://baoliaowang89.buzz
 
 ### 91国产精品地址发布页
-### 【地址1】：https://91gacbjcpd.buzz
+### 【地址1】：https://91guochanjp69.buzz
 
 ### 粉嫩小姐姐地址发布页
 ### 【地址1】：https://fennenxiaojj33.buzz/fennenxiaojj
@@ -17,7 +17,7 @@
 ### 【地址1】：https://caangbjicngdge.xyz/hgsq
 
 ### 蜜汁TV地址发布页
-### 【地址1】：https://mizhitv12.buzz
+### 【地址1】：https://mizhitv13.buzz
 
 ### 超级淫先生地址发布页
 ### 【地址1】：https://chaojiyinxs53.buzz
