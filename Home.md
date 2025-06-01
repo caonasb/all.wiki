@@ -5,7 +5,7 @@
 ### [点击下载yandex浏览器](https://browser.yandex.com/)
 
 ### 爆料网地址发布页
-### 【地址1】：<a href="https://baoliaowang92.buzz/haoliao" target="_blank">https://baoliaowang92.buzz/haoliao</a>
+### 地址1：<a href="https://baoliaowang92.buzz/haoliao" target="_blank">https://baoliaowang92.buzz/haoliao</a>
 
 ### 91国产精品地址发布页
 ### 【地址1】：https://91guochanjp75.buzz/haoping
