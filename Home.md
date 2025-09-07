@@ -4,27 +4,18 @@
 ### [点击下载edge浏览器](https://www.microsoft.com/zh-cn/edge/download)
 ### [点击下载yandex浏览器](https://browser.yandex.com/)
 
-### 爆料网地址发布页
-### 【地址1】：<a href="https://baoliaowang92.buzz/haoliao" target="_blank">https://baoliaowang92.buzz/haoliao</a>
 
-### 91国产精品地址发布页
-### 【地址1】：https://91guochanjp75.buzz/haoping
+### 看片大师地址发布页
+### 【地址1】： <a href="https://kpds891.buzz/kpds2" target="_blank">https://kpds891.buzz/kpds2</a>
 
-### 粉嫩小姐姐地址发布页
-### 【地址1】：https://fennenxiaojj36.click/fennenxiaojj
+### 片多多导航地址发布页
+### 【地址1】：<a href="https://pianbb691.buzz/pdd2" target="_blank">https://pianbb691.buzz/pdd2</a>
 
-### 黄瓜社区地址发布页
-### 【地址1】：https://nancjgren65.buzz/cjg
+### 狼友福利导航地址发布页
+### 【地址1】：<a href="https://langyoudh22.buzz/lyfl" target="_blank">https://langyoudh22.buzz/lyfl</a>
 
-### 蜜汁TV地址发布页
-### 【地址1】：https://mizhitv19.click/haoshu
 
-### 超级淫先生地址发布页
-### 【地址1】：https://chaojiyinxs56.buzz/haoxs
+### 【防迷路联系邮箱】：langyou1688@proton.me
 
-### 精品阁地址发布页
-### 【地址1】：https://jingpinge56.buzz/haopin
+### 重要提示：一定记得收藏本页面，方便找到回家的路！
 
-### 【防迷路联系邮箱】：zuixindizhi@proton.me
-
-### 重要提示：一定记得收藏本页面，随时找到回家的路！
