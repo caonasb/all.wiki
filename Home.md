@@ -6,13 +6,13 @@
 
 
 ### 看片大师导航地址发布页1
-### 【地址1】： <a href="https://kpds891.buzz/kpds2" target="_blank">https://kpds891.buzz/kpds2</a>
+### 【地址1】： <a href="https://kpds792.buzz/kpds1" target="_blank">https://kpds792.buzz/kpds1</a>
 
 ### 看片大师导航地址发布页2
-### 【地址1】：<a href="https://kpds791.buzz/kpds1" target="_blank">https://kpds791.buzz/kpds1</a>
+### 【地址1】：<a href="https://kpds892.buzz/kpds2" target="_blank">https://kpds892.buzz/kpds2</a>
 
 ### 狼友福利导航地址发布页
-### 【地址1】：<a href="https://langyoudh22.buzz/lyfl" target="_blank">https://langyoudh22.buzz/lyfl</a>
+### 【地址1】：<a href="https://langyoudh23.buzz/lyfl" target="_blank">https://langyoudh23.buzz/lyfl</a>
 
 
 ### 【防迷路联系邮箱】：langyou1688@proton.me
